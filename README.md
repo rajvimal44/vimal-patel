@@ -1,7 +1,33 @@
 # Hi there, I'm Vimal Dadhaniya 👋
 ### Senior Frontend Developer based in Ahmedabad, India
 
-Result-oriented Senior UI/Frontend Developer with over 12 years of professional experience designing, developing, and deploying high-performance, responsive, and cross-browser compatible web applications.
+I am a Senior UI Developer with 12+ years of experience specializing in building responsive, highly accessible, and cross-browser-compatible web applications. I bridge the gap between complex UI/UX designs and high-performance, maintainable codebase all while pioneering AI-augmented development workflows to drastically increase engineering velocity.
+
+What sets me apart is my focus on the future of frontend engineering. I actively build and deploy AI Agents using Claude and leverage the Model Context Protocol (MCP) to connect Figma, creating highly automated, seamless design-to-code pipelines that eliminate repetitive tasks and optimize delivery timelines.
+
+**🛠️ Core Competencies & Technical Expertise:**
+
+**Advanced AI Workflows:** 
+AI Agent Architecture, Claude, Model Context Protocol (MCP), Design-to-Code Automation.
+
+**Frontend Architecture:**
+React.js, Semantic HTML5, CSS3, SCSS/SASS, Flexbox, CSS Grid.
+
+UI Frameworks & Design Ecosystems: 
+Tailwind CSS, Bootstrap, Figma, Adobe XD, Sketch.
+
+Engineering Best Practices: 
+UI Performance Optimization, Web Accessibility (WCAG), Cross-Browser Engineering, Git, Code Reviews, Agile/Scrum.
+
+I thrive in collaborative, fast-paced environments where I can provide technical leadership, mentor engineering teams, and drive automation that translates directly into impactful business outcomes.
+
+💼 Let’s Connect!
+
+I am currently exploring new opportunities for Senior UI Developer / Frontend Lead roles where I can drive next-gen frontend architecture and AI automation.
+
+📩 Email: rajvimal7574@gmail.com 
+
+📍 Availability: Ahmedabad / Gandhinagar
 
 ---
 
